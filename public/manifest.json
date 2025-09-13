@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Email Watcher",
+  "version": "1.0.0",
+  "description": "Watches ChatGPT prompts for email addresses, alerts user, and stores issues in local storage.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["https://chat.openai.com/*", "https://*.openai.com/*", "https://chatgpt.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://chat.openai.com/*", "https://*.openai.com/*", "https://chatgpt.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injectedApp.js", "injectedApp.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

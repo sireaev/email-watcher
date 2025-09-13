@@ -1,0 +1,82 @@
+/* index */
+div#root {
+  height: 500px;
+  width: 500px;
+}
+
+/* modal.css */
+.ew-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(12, 12, 12, 0.45);
+  z-index: 9999999;
+}
+
+.ew-modal {
+  width: 520px;
+  max-width: calc(100% - 40px);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.ew-modal-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.ew-modal-header h3 { margin: 0; font-size: 16px; }
+
+.ew-close {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.ew-tabs {
+  display:flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f3f3;
+}
+
+.ew-tabs button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.ew-tabs .active {
+  background: #fff;
+  border-color: #ddd;
+  box-shadow: inset 0 -2px 0 rgba(0,0,0,0.02);
+}
+
+.ew-content {
+  padding: 12px 16px;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.ew-footer {
+  padding: 8px 12px;
+  border-top: 1px solid #eee;
+  font-size: 12px;
+  color: #666;
+}
+
+.history-list { padding-left: 16px; }
+
+.ctx { color: #444; font-size: 13px; margin-top: 6px; }
+.time { color: #888; font-size: 12px; margin-top: 4px; display:block; }
